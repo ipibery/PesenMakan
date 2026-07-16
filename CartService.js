@@ -1,3 +1,3 @@
 function cart(){
-    console.log("Cart");
+    console.log("Cart Main");
 }
